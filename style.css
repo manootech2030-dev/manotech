@@ -2417,3 +2417,5 @@ img {
   font-size: 13px;
   color: var(--text-dim);
 }
+
+.submit-feedback-msg.error { display:block; color:#ff6b6b; }

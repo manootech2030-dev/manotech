@@ -2,6 +2,9 @@
 <html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://www.facebook.com; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MANOO Tech | Premier Mobile & Web Software Engineering</title>
   <meta name="description" content="MANOO Tech is an elite technology studio specializing in native Android apps, web platforms, and Google Play publication. Discover MuziPlay, Brixy Match-3, AAB to APK Studio and RUZMI.">
@@ -308,23 +311,23 @@
               </div>
               <!-- Interactive Screen Tabs -->
               <div class="preview-tabs">
-                <button type="button" class="preview-tab-btn active" onclick="switchScreenshot('muziplayScreenImg', 'assets/images/muziplay-player.png', this)">
+                <button type="button" class="preview-tab-btn active" data-shot-target="muziplayScreenImg" data-shot-src="assets/images/muziplay-player.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
                   <span>Player</span>
                 </button>
-                <button type="button" class="preview-tab-btn" onclick="switchScreenshot('muziplayScreenImg', 'assets/images/muziplay-lyrics.png', this)">
+                <button type="button" class="preview-tab-btn" data-shot-target="muziplayScreenImg" data-shot-src="assets/images/muziplay-lyrics.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
                   <span>Live Lyrics</span>
                 </button>
-                <button type="button" class="preview-tab-btn" onclick="switchScreenshot('muziplayScreenImg', 'assets/images/muziplay-settings.png', this)">
+                <button type="button" class="preview-tab-btn" data-shot-target="muziplayScreenImg" data-shot-src="assets/images/muziplay-settings.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
                   <span>DSP Settings</span>
                 </button>
-                <button type="button" class="preview-tab-btn" onclick="switchScreenshot('muziplayScreenImg', 'assets/images/muziplay-library.png', this)">
+                <button type="button" class="preview-tab-btn" data-shot-target="muziplayScreenImg" data-shot-src="assets/images/muziplay-library.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
                   <span>Library</span>
                 </button>
-                <button type="button" class="preview-tab-btn" onclick="switchScreenshot('muziplayScreenImg', 'assets/images/muziplay-themes.png', this)">
+                <button type="button" class="preview-tab-btn" data-shot-target="muziplayScreenImg" data-shot-src="assets/images/muziplay-themes.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 10 10 0 0 0 0-20"/></svg>
                   <span>3D Themes</span>
                 </button>
@@ -348,15 +351,15 @@
               </div>
               <!-- Interactive Screen Tabs -->
               <div class="preview-tabs">
-                <button type="button" class="preview-tab-btn active" onclick="switchScreenshot('brixyScreenImg', 'assets/images/brixy-gameplay.png', this)">
+                <button type="button" class="preview-tab-btn active" data-shot-target="brixyScreenImg" data-shot-src="assets/images/brixy-gameplay.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
                   <span>Gameplay Board</span>
                 </button>
-                <button type="button" class="preview-tab-btn" onclick="switchScreenshot('brixyScreenImg', 'assets/images/brixy-menu.png', this)">
+                <button type="button" class="preview-tab-btn" data-shot-target="brixyScreenImg" data-shot-src="assets/images/brixy-menu.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
                   <span>Adventure Menu</span>
                 </button>
-                <button type="button" class="preview-tab-btn" onclick="switchScreenshot('brixyScreenImg', 'assets/images/brixy-levels.png', this)">
+                <button type="button" class="preview-tab-btn" data-shot-target="brixyScreenImg" data-shot-src="assets/images/brixy-levels.png">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
                   <span>Stage Map</span>
                 </button>
@@ -444,7 +447,7 @@
                   <img id="aabScreenImg" src="assets/images/aab-studio-home.jpg" alt="AAB to APK Studio screenshot">
                 </div>
               </div>
-              <div class="preview-tabs"><button type="button" class="preview-tab-btn active" onclick="switchScreenshot('aabScreenImg', 'assets/images/aab-studio-home.jpg', this)"><span>Home</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('aabScreenImg', 'assets/images/aab-studio-home2.jpg', this)"><span>Convert</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('aabScreenImg', 'assets/images/aab-studio-settings.jpg', this)"><span>Settings</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('aabScreenImg', 'assets/images/aab-studio-accent.jpg', this)"><span>Themes</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('aabScreenImg', 'assets/images/aab-studio-settings2.jpg', this)"><span>Options</span></button></div>
+              <div class="preview-tabs"><button type="button" class="preview-tab-btn active" data-shot-target="aabScreenImg" data-shot-src="assets/images/aab-studio-home.jpg"><span>Home</span></button><button type="button" class="preview-tab-btn" data-shot-target="aabScreenImg" data-shot-src="assets/images/aab-studio-home2.jpg"><span>Convert</span></button><button type="button" class="preview-tab-btn" data-shot-target="aabScreenImg" data-shot-src="assets/images/aab-studio-settings.jpg"><span>Settings</span></button><button type="button" class="preview-tab-btn" data-shot-target="aabScreenImg" data-shot-src="assets/images/aab-studio-accent.jpg"><span>Themes</span></button><button type="button" class="preview-tab-btn" data-shot-target="aabScreenImg" data-shot-src="assets/images/aab-studio-settings2.jpg"><span>Options</span></button></div>
             </div>
             <div class="app-details-col">
               <div class="app-brand-row">
@@ -501,7 +504,7 @@
                   <img id="ruzScreenImg" src="assets/images/ruzmi-play-1.jpg" alt="RUZMI app screen" style="object-fit:cover;object-position:top;">
                 </div>
               </div>
-              <div class="preview-tabs"><button type="button" class="preview-tab-btn active" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-1.jpg', this)"><span>1</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-2.jpg', this)"><span>2</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-3.jpg', this)"><span>3</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-4.jpg', this)"><span>4</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-5.jpg', this)"><span>5</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-6.jpg', this)"><span>6</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-7.jpg', this)"><span>7</span></button><button type="button" class="preview-tab-btn" onclick="switchScreenshot('ruzScreenImg', 'assets/images/ruzmi-play-8.jpg', this)"><span>8</span></button></div>
+              <div class="preview-tabs"><button type="button" class="preview-tab-btn active" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-1.jpg"><span>1</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-2.jpg"><span>2</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-3.jpg"><span>3</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-4.jpg"><span>4</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-5.jpg"><span>5</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-6.jpg"><span>6</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-7.jpg"><span>7</span></button><button type="button" class="preview-tab-btn" data-shot-target="ruzScreenImg" data-shot-src="assets/images/ruzmi-play-8.jpg"><span>8</span></button></div>
             </div>
             <div class="app-details-col">
               <div class="app-brand-row">
@@ -775,15 +778,16 @@
 
           <!-- Contact Form -->
           <div class="contact-form-col">
-            <form class="contact-form" id="mainContactForm">
+            <form class="contact-form" id="mainContactForm" novalidate>
+              <div style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true"><label>Leave empty <input type="text" name="_honey" id="contactHoney" tabindex="-1" autocomplete="off"></label></div>
               <div class="form-row">
                 <div class="form-group">
                   <label class="form-label" for="contactName" data-i18n="contact_name_label">Your Name</label>
-                  <input type="text" id="contactName" class="form-input" placeholder="Michael" required>
+                  <input type="text" id="contactName" class="form-input" maxlength="100" placeholder="Michael" required>
                 </div>
                 <div class="form-group">
                   <label class="form-label" for="contactEmail" data-i18n="contact_email_label">Your Email</label>
-                  <input type="email" id="contactEmail" class="form-input" placeholder="michael@example.com" required>
+                  <input type="email" id="contactEmail" class="form-input" maxlength="150" placeholder="michael@example.com" required>
                 </div>
               </div>
 
@@ -799,7 +803,7 @@
 
               <div class="form-group">
                 <label class="form-label" for="contactMessage" data-i18n="contact_msg_label">Project Details &amp; Requirements</label>
-                <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="Tell us about your project vision, target timeline, or feedback..." required></textarea>
+                <textarea id="contactMessage" class="form-textarea" maxlength="3000" rows="4" placeholder="Tell us about your project vision, target timeline, or feedback..." required></textarea>
               </div>
 
               <button type="submit" class="btn-primary" id="contact-submit-btn">

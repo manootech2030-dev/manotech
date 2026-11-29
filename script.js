@@ -890,24 +890,43 @@ function initForms() {
   const feedbackMsg = document.getElementById('contactFeedback');
 
   if (mainContactForm) {
-    mainContactForm.addEventListener('submit', (e) => {
+    mainContactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const ar = currentLang === 'ar';
       const submitBtn = mainContactForm.querySelector('button[type="submit"]');
+      const val = (id) => ((document.getElementById(id) || {}).value || '').trim();
+      const name = val('contactName'), email = val('contactEmail'), subject = val('contactSubject'), message = val('contactMessage');
+      const honey = val('contactHoney');
+      const show = (ok, text) => {
+        if (!feedbackMsg) return;
+        feedbackMsg.className = 'submit-feedback-msg ' + (ok ? 'success' : 'error');
+        feedbackMsg.textContent = text;
+      };
+      if (honey) return;
+      if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message) {
+        show(false, ar ? 'من فضلك املأ الاسم والبريد الصحيح والرسالة.' : 'Please enter your name, a valid email and a message.');
+        return;
+      }
+      const original = submitBtn.textContent;
       submitBtn.disabled = true;
-      submitBtn.textContent = currentLang === 'ar' ? 'جاري إرسال الرسالة...' : 'Transmitting Message...';
-
-      setTimeout(() => {
-        submitBtn.disabled = false;
-        submitBtn.textContent = currentLang === 'ar' ? 'إرسال تفاصيل المشروع' : 'Send Project Inquiry';
-        if (feedbackMsg) {
-          feedbackMsg.className = 'submit-feedback-msg success';
-          feedbackMsg.innerHTML = currentLang === 'ar' 
-            ? `<strong>شكراً لك!</strong> تم توجيه رسالتك إلى <code>manootech2030@gmail.com</code>. سيتواصل معك أحد مهندسينا خلال 24 ساعة عمل.`
-            : `<strong>Thank you!</strong> Your message has been routed to <code>manootech2030@gmail.com</code>. Our senior engineers will follow up within 24 business hours.`;
-        }
-        showToast(currentLang === 'ar' ? 'تم استلام رسالتك بنجاح!' : 'Inquiry received! We will reply promptly.');
+      submitBtn.textContent = ar ? 'جاري إرسال الرسالة...' : 'Sending...';
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ access_key: '587cfd82-2eaa-482b-a7a8-034d38b538a3', botcheck: honey, from_name: 'MANOO TECH website', name, email, subject, message, subject: 'MANOO TECH website: ' + subject.slice(0, 80), replyto: email })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || String(data.success) === 'false') throw new Error('send failed');
+        show(true, ar ? 'شكراً لك! تم إرسال رسالتك وسنرد عليك قريباً.' : 'Thank you! Your message was sent. We will reply soon.');
+        showToast(ar ? 'تم إرسال رسالتك بنجاح!' : 'Message sent!');
         mainContactForm.reset();
-      }, 900);
+      } catch (err) {
+        show(false, ar ? 'تعذر إرسال الرسالة الآن. حاول مرة أخرى أو راسلنا على manootech2030@gmail.com' : 'Could not send right now. Please try again or email manootech2030@gmail.com');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = original;
+      }
     });
   }
 }
@@ -949,3 +968,8 @@ function initStatsCounter() {
   const statsRow = document.querySelector('.hero-stats-row');
   if (statsRow) observer.observe(statsRow);
 }
+
+document.addEventListener('click', (ev) => {
+  const btn = ev.target.closest && ev.target.closest('[data-shot-target]');
+  if (btn) window.switchScreenshot(btn.getAttribute('data-shot-target'), btn.getAttribute('data-shot-src'), btn);
+});
