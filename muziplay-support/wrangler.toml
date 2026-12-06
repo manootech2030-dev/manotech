@@ -1,0 +1,13 @@
+name = "muziplay-support"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[observability]
+enabled = true
+
+[[kv_namespaces]]
+binding = "KV"
+id = "1c1324211a724a2d844f947022c9d405"
+
+[triggers]
+crons = ["* * * * *"]
