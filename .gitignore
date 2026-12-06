@@ -11,3 +11,6 @@ desktop.ini
 
 # Raw uploads
 WhatsApp Image*.jpeg
+
+.surge/
+CNAME
