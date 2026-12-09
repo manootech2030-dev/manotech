@@ -12,3 +12,5 @@ Allow: /ads.txt
 User-agent: AdsBot-Google
 Allow: /app-ads.txt
 Allow: /ads.txt
+
+Sitemap: https://manootech.online/sitemap.xml
