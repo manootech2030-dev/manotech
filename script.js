@@ -292,6 +292,10 @@ const translations = {
     muzi_contact_banner_title: "MANOO Tech — MuziPlay Compliance Team",
     muzi_contact_banner_sub: "Direct point of contact for Google Play compliance, data rights, and technical queries.",
 
+    muzi_toc_11: "11. Account and Data Deletion",
+    muzi_sec11_title: "11. Account and Data Deletion",
+    muzi_sec11_body: `<p><strong>Account and Cloud Data Deletion - MuziPlay (Account Deletion):</strong></p><p>MuziPlay, developed by MANOO TECH, lets users permanently delete their account and all associated cloud data (email address, name, and saved cloud settings) at any time from inside the app by going to Settings, then Account, then Delete account permanently.</p><p>If you uninstall the app from your phone, you can still request permanent deletion of your account and all of its data by writing to us from the same email address registered on the account at <a href="mailto:manootech2030@gmail.com" class="gradient-cyan"><strong>manootech2030@gmail.com</strong></a>, and the full deletion will be carried out within 48 hours with no data retained.</p>`,
+
     // Brixy Specific Privacy Policy (English)
     brixy_priv_badge: "Official Game Privacy Policy",
     brixy_priv_hero_title: `Brixy Match-3 <span class="brixy-gradient-text">Privacy Policy</span>`,
@@ -561,6 +565,10 @@ const translations = {
     muzi_sec10_body: `<p>إذا كان لديك أي استفسار قانوني أو تنظيمي أو تقني يخص سياسة الخصوصية هذه أو ممارسات حماية البيانات في MuziPlay، فإن فريقنا متاح للتواصل مباشرة:</p><div class="policy-contact-banner"><h4 data-i18n="muzi_contact_banner_title">فريق الامتثال والهندسة بتطبيق MuziPlay - MANOO Tech</h4><p data-i18n="muzi_contact_banner_sub">نقطة التواصل المباشرة للامتثال لمتجر Google Play، وحقوق حذف البيانات، والاستفسارات التقنية.</p><a href="mailto:manootech2030@gmail.com?subject=MuziPlay%20Privacy%20Inquiry" class="btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>manootech2030@gmail.com</span></a></div>`,
     muzi_contact_banner_title: "فريق الامتثال والهندسة بتطبيق MuziPlay - MANOO Tech",
     muzi_contact_banner_sub: "نقطة التواصل المباشرة للامتثال لمتجر Google Play، وحقوق حذف البيانات، والاستفسارات التقنية.",
+
+    muzi_toc_11: "11. حذف الحساب والبيانات",
+    muzi_sec11_title: "11. حذف الحساب والبيانات",
+    muzi_sec11_body: `<p><strong>حذف الحساب والبيانات السحابية – تطبيق MuziPlay (Account Deletion):</strong></p><p>يتيح تطبيق MuziPlay التابع لـ MANOO TECH للمستخدمين حذف حساباتهم وجميع بياناتهم السحابية المرتبطة (البريد الإلكتروني، الاسم، والإعدادات السحابية المحفوظة) نهائياً في أي وقت من داخل التطبيق عبر الدخول إلى: الإعدادات ← الحساب ← حذف الحساب نهائياً.</p><p>وفي حال إلغاء تثبيت التطبيق من الهاتف، يمكن طلب حذف الحساب وجميع بياناته نهائياً عبر مراسلتنا من نفس البريد الإلكتروني المسجل على: <a href="mailto:manootech2030@gmail.com" class="gradient-cyan"><strong>manootech2030@gmail.com</strong></a>، وسيتم تنفيذ الحذف الكامل خلال 48 ساعة دون الاحتفاظ بأي بيانات.</p>`,
 
     // Brixy Specific Privacy Policy (Arabic)
     brixy_priv_badge: "وثيقة سياسة الخصوصية الرسمية للعبة",
