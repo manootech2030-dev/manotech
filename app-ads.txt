@@ -162,3 +162,5 @@ lijit.com, 528770, RESELLER, fafdf38b16bf6b2b
 lijit.com, 606973, RESELLER, fafdf38b16bf6b2b
 monetrix.ai, 10761, RESELLER
 start.io, 131192070, RESELLER
+playdigo.com, 1965, RESELLER
+undertone.com, 4325, RESELLER
