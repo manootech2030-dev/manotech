@@ -928,11 +928,20 @@ img {
   color: var(--text-main);
 }
 
-/* App Action Buttons */
+/* App Action Buttons: Play button full width on top, details + privacy share row 2 */
 .app-actions-row {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
+}
+
+.app-actions-row > a {
+  width: 100%;
+  min-width: 0;
+}
+
+.app-actions-row .app-play-btn {
+  grid-column: 1 / -1;
 }
 
 /* Mockup Display Box */
@@ -1848,7 +1857,7 @@ img {
   }
 
   .app-actions-row {
-    flex-direction: column;
+    grid-template-columns: 1fr;
     width: 100%;
     gap: 10px;
   }
