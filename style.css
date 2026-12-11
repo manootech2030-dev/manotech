@@ -944,6 +944,11 @@ img {
   grid-column: 1 / -1;
 }
 
+/* A card with only two actions (no privacy link) spans the whole second row */
+.app-actions-row > a:nth-child(2):last-child {
+  grid-column: 1 / -1;
+}
+
 /* Mockup Display Box */
 .app-mockup-wrapper {
   position: relative;
